@@ -3,7 +3,7 @@
 :root[data-tema="oscuro"]{--ink:#E8EDF3;--denim:#9CC0F0;--chalk:#0E1621;--paper:#16222F;--muted:#9AA9BA}
 *{box-sizing:border-box;margin:0}
 body{font-family:'Poppins',sans-serif;background:var(--chalk);color:var(--ink);line-height:1.6}
-img{display:block;width:100%;height:auto}
+img{display:block;width:100%; height: 100%;object-fit: cover; }
 header{display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw}
 .marca{font-weight:700;font-size:1.4rem;color:var(--denim);letter-spacing:-.02em}
 button{font:inherit;background:var(--denim);color:var(--chalk);border:0;padding:.5rem 1rem;border-radius:99px;cursor:pointer}
